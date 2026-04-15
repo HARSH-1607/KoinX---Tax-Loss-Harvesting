@@ -1,0 +1,148 @@
+.table-wrapper {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.table-container {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+}
+
+.holdings-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.holdings-table th,
+.holdings-table td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.holdings-table th {
+  background-color: #f8fafc;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.holdings-table tbody tr {
+  transition: all 0.2s ease;
+}
+
+.holdings-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.holdings-table tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+.holdings-table tbody tr.selected-row {
+  background-color: #eff6ff;
+}
+
+.checkbox-cell {
+  width: 50px;
+  text-align: center;
+}
+
+.custom-checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #2563eb;
+}
+
+.asset-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.asset-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: contain;
+  background-color: #f8fafc;
+  border: 1px solid var(--border-light);
+}
+
+.asset-names {
+  display: flex;
+  flex-direction: column;
+}
+
+.asset-coiname {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.asset-symbol {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.holding-info, .gain-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.holding-amount {
+  font-weight: 500;
+}
+
+.holding-price, .gain-balance {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.current-price {
+  font-weight: 500;
+}
+
+.sell-amount {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.sell-amount.active {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.view-all-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+  padding: 1rem 0;
+}
+
+.view-all-btn {
+  background-color: white;
+  border: 1px solid var(--border-light);
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.view-all-btn:hover {
+  border-color: #2563eb;
+  background-color: #eff6ff;
+  transform: translateY(-1px);
+}
